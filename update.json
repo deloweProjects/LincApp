@@ -29,11 +29,15 @@
     "",
     "Keys beginning with an underscore are ignored by both parsers."
   ],
-  "latest": "1.0.0.19",
+  "latest": "1.0.0.20",
   "minimumSupported": "1.0.0-beta.1",
-  "notes": "Mirroring plays sound on one device; Fill this monitor",
+  "notes": "linc, a real command for PowerShell/cmd. Sharing several files at once is fixed. Typing on the PC into the phone's mirror no longer wipes a line when you press Enter.",
   "desktop": {
-    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.19/Linc-Setup-1.0.0.19.exe",
-    "sha256": "C8AB667C0A1457C7D985983DB8B5AD572546F1E2866D49D61D2E87CCA4069997"
+    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.20/Linc-Setup-1.0.0.20.exe",
+    "sha256": "F0C1CB8F735D3D5B58FB8CAB12E1585A651D80C19903243658119007998E8CC7"
+  },
+  "android": {
+    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.20/Linc-Companion-1.0.0.20-2026-12-18.apk",
+    "sha256": "D4FE06E5AB08E500F7F7035B15C6B4968D534E11E910BD51EDE8DFD296122197"
   }
 }
