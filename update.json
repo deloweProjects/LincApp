@@ -29,15 +29,15 @@
     "",
     "Keys beginning with an underscore are ignored by both parsers."
   ],
-  "latest": "1.0.0.21",
+  "latest": "1.0.0.22",
   "minimumSupported": "1.0.0-beta.1",
-  "notes": "Themes: black and white, your wallpaper's colours or your own accent, in light or dark (Settings, Appearance). New on the PC: AI for apps and Linc Access, both off until you turn them on. Updating Linc on the PC no longer stops halfway.",
+  "notes": "Updates now work properly on the phone (Settings, Updates). New on the PC: type linc in a terminal to run everything in Linc, and any app on your phone, without its window. Type linc help to see it all.",
   "desktop": {
-    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.21/Linc-Setup-1.0.0.21.exe",
-    "sha256": "4C59ABE194231BC4F8A21FAAA36B0933EAA2E2B0ADE97D38025A78BA94EF0D26"
+    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.22/Linc-Setup-1.0.0.22.exe",
+    "sha256": "72CA63CED4B54ABDAF3C384AC13CCAE2D5BCC83409DD3EF37291FF768A547CB9"
   },
   "android": {
-    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.21/Linc-Companion-1.0.0.21-2026-12-27.apk",
-    "sha256": "9B860C66C8C585F418DF95D0B3413FA24E1468F5F6C0A9153BE7C6418E19C5A9"
+    "url": "https://github.com/deloweProjects/LincApp/releases/download/v1.0.0.22/Linc-Companion-1.0.0.22-2026-12-27.apk",
+    "sha256": "37E3F9B6903935756C7337B5842D168B6CC260E2F351F56DA33406A0ABE5569B"
   }
 }
